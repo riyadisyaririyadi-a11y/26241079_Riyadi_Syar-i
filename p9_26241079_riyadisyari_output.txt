@@ -1,0 +1,16 @@
+Masukkan nama lengkap: RIYADI SYAR'I
+Masukkan NIM: 26241079
+Masukkan nilai akhir: 88
+Masukkan kehadiran (%): 90
+========== HASIL AKADEMIK ==========
+Nama         : Riyadi Syar'I
+NIM          : 26241079
+Nilai Akhir  : 88.0
+Kehadiran    : 90.0 %
+Nilai Huruf  : A
+Status       : Lulus
+=====================================
+
+
+** Process exited - Return Code: 0 **
+
