@@ -1,0 +1,15 @@
+Masukkan nama: RIYADI SYAR'I
+Masukkan NIM: 26241079
+========== ANALISIS NIM ==========
+Nama            : Riyadi Syar'I
+NIM             : 26241079
+Dua digit akhir : 79
+Jenis bilangan  : Ganjil
+Kategori angka  : 50 atau lebih
+================================
+
+
+** Process exited - Return Code: 0 **
+
+
+
