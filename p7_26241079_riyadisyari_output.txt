@@ -1,0 +1,15 @@
+Masukkan nama: RIYADI SYAR'I
+Masukkan NIM : 26241079
+======= MANIPULASI STRING =======
+Nama Kapital : RIYADI SYAR'I
+Nama Title   : Riyadi Syar'I
+Panjang Nama : 13
+Huruf Awal   : R
+Huruf Akhir  : I
+Awal NIM     : 26
+Akhir NIM    : 79
+NIM Diulang  : 2624107926241079
+=================================
+
+
+** Process exited - Return Code: 0 **
